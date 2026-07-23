@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EditKaro | Portfolio</title>
+
+    <meta name="description"
+        content="EditKaro is a professional video editing agency specializing in commercials, gaming edits, anime edits, documentaries, social media content, and cinematic storytelling.">
+
+    <meta name="keywords"
+        content="video editing, editkaro, video editor, reels editing, youtube editing, gaming edits, anime edits, commercial ads">
+
+    <meta name="author" content="EditKaro">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- LOADER -->
+    <div id="loader">
+
+        <div class="loader-content">
+
+            <h1 class="loader-logo">
+                EDIT
+                <span>KARO</span>
+            </h1>
+
+            <div class="loader-line"></div>
+
+        </div>
+
+    </div>
+    <header>
+
+        <nav class="navbar">
+
+           <a href="index.html" class="logo" aria-label="EditKaro Home">
+                Edit<span>Karo</span>
+            </a>
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html" class="active">Portfolio</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <button
+    type="button"
+    class="menu-btn"
+    aria-label="Open navigation menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </nav>
+
+    </header> 
+    <main>
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="section reveal">
+
+        <div class="container">
+
+            <p class="section-tag">
+                Portfolio
+            </p>
+
+            <h2 class="section-title">
+                Our Creative Work
+            </h2>
+
+            <p class="section-description">
+                Browse our latest projects across multiple categories including gaming,
+                anime, advertisements, documentaries, color grading, and social media content.
+            </p>
+
+            <div class="filter-buttons">
+
+                <button class="active" data-filter="all">All</button>
+                <button data-filter="short-form">Short Form</button>
+                <button data-filter="long-form">Long Form</button>
+                <button data-filter="gaming">Gaming</button>
+                <button data-filter="anime">Anime</button>
+                <button data-filter="football">Football</button>
+                <button data-filter="ads">Ads</button>
+                <button data-filter="documentary">Documentary</button>
+                <button data-filter="color-grading">Color Grading</button>
+                <button data-filter="ecommerce">eCommerce</button>
+            </div>
+
+            <div class="portfolio-grid">
+
+                <!-- Card 1 -->
+
+                <div class="portfolio-card" data-category="gaming">
+
+                    <img src="assets/images/gaming.jpg" alt="Gaming Edit" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Gaming Edit</h3>
+
+                        <p class="project-category">Short Form</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 2 -->
+
+                <div class="portfolio-card" data-category="anime">
+
+                    <img src="assets/images/anime.png" alt="Anime Edit" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Anime Edit</h3>
+
+                        <p class="project-category">Reels</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- Card 3 -->
+                <div class="portfolio-card" data-category="ads">
+
+                    <img src="assets/images/commercial.jpg" alt="Commercial Ad" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Commercial Ad</h3>
+
+                        <p class="project-category">eCommerce</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Card 4 -->
+                <div class="portfolio-card" data-category="football">
+                    <img src="assets/images/football.jpg" alt="Football Edit" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Football Edit</h3>
+
+                        <p class="project-category">Sports</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+
+                    </div>
+
+                </div>
+                  <!-- Card 5 -->
+                <div class="portfolio-card" data-category="short-form">
+
+                    <img src="assets/images/shortVideo.webp" alt="Short Form Video" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Short Form Edit</h3>
+
+                        <p class="project-category">Instagram Reels</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+                    </div>
+
+                </div>
+                  <!-- Card 6 -->
+                <div class="portfolio-card" data-category="long-form">
+
+                    <img src="assets/images/longvideo.webp" alt="Long Form Video" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Long Form Edit</h3>
+
+                        <p class="project-category">YouTube</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+
+                    </div>
+
+                </div>
+                  <!-- Card 7 -->
+                <div class="portfolio-card" data-category="documentary">
+
+                    <img src="assets/images/docu.jpg" alt="Documentary" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Documentary</h3>
+
+                        <p class="project-category">Storytelling</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+                    </div>
+
+                </div>
+                  <!-- Card 8 -->
+                <div class="portfolio-card" data-category="color-grading">
+
+                    <img src="assets/images/colorGrading.webp" alt="Color Grading" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">Color Grading</h3>
+
+                        <p class="project-category">Cinematic</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+
+                    </div>
+
+                </div>
+                  <!-- Card 9 -->
+                <div class="portfolio-card" data-category="ecommerce">
+
+                    <img src="assets/images/ecommerce.png" alt="eCommerce Ad" loading="lazy">
+
+                    <div class="portfolio-overlay">
+
+                        <h3 class="project-title">eCommerce Ad</h3>
+
+                        <p class="project-category">Product Promotion</p>
+
+                        <a href="contact.html" class="watch-btn">
+                            Request Sample
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- TESTIMONIALS SECTION -->
+
+    <section id="testimonials" class="section reveal">
+
+        <div class="container">
+
+            <p class="section-tag">
+                Testimonials
+            </p>
+
+            <h2 class="section-title">
+                What Our Clients Say
+            </h2>
+
+            <p class="section-description">
+                We take pride in delivering creative, high-quality videos that help our clients grow their brands.
+            </p>
+
+            <div class="testimonials-grid">
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="testimonial-text">
+                        "EditKaro completely transformed our promotional videos. The editing quality was
+                        exceptional, and delivery was incredibly fast."
+                    </p>
+
+                    <div class="testimonial-user">
+
+                        <img src="assets/images/client1.jpg" alt="Client" loading="lazy">
+
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <span>Marketing Manager</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="testimonial-text">
+                        "Professional editing, smooth communication, and amazing storytelling. Highly recommended
+                        for creators."
+                    </p>
+
+                    <div class="testimonial-user">
+
+                        <img src="assets/images/client2.jpg" alt="Client" loading="lazy">
+
+                        <div>
+                            <h4>David Miller</h4>
+                            <span>YouTube Creator</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="testimonial-card">
+
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <p class="testimonial-text">
+                        "The team understood our vision perfectly and delivered cinematic videos beyond
+                        expectations."
+                    </p>
+
+                    <div class="testimonial-user">
+
+                        <img src="assets/images/client3.jpg" alt="Client" loading="lazy">
+
+                        <div>
+                            <h4>Emily Brown</h4>
+                            <span>Brand Owner</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLIENTS SECTION -->
+    <section id="clients" class="section reveal">
+
+        <div class="container">
+
+            <p class="section-tag">
+                Trusted By
+            </p>
+
+            <h2 class="section-title">
+                Brands We've Worked With
+            </h2>
+
+            <p class="section-description">
+                We collaborate with creators, startups, and businesses across different industries to produce
+                engaging video content.
+            </p>
+
+            <div class="clients-grid">
+
+                <div class="client-card">
+                    <img src="assets/images/client-logo1.webp" alt="Client Logo" loading="lazy">
+                </div>
+
+                <div class="client-card">
+                    <img src="assets/images/client-logo2.png" alt="Client Logo" loading="lazy">
+                </div>
+
+                <div class="client-card">
+                    <img src="assets/images/client-logo3.png" alt="Client Logo" loading="lazy">
+                </div>
+
+                <div class="client-card">
+                    <img src="assets/images/client-logo4.png" alt="Client Logo" loading="lazy">
+                </div>
+
+                <div class="client-card">
+                    <img src="assets/images/client-logo5.png" alt="Client Logo" loading="lazy">
+                </div>
+
+                <div class="client-card">
+                    <img src="assets/images/client-logo6.png" alt="Client Logo" loading="lazy">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    </main>
+
+ <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <div class="footer-about">
+
+               <a href="index.html" class="logo" aria-label="EditKaro Home">
+                    Edit<span>Karo</span>
+                </a>
+
+                <p>
+                    Professional video editing agency creating cinematic stories,
+                    commercials, gaming edits, documentaries, and social media content.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <ul>
+
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-services">
+
+                <h3>Services</h3>
+
+                <ul>
+
+                    <li>Video Editing</li>
+                    <li>Color Grading</li>
+                    <li>Commercial Ads</li>
+                    <li>Gaming Videos</li>
+                    <li>Anime Edits</li>
+
+                </ul>
+
+            </div>
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>Email: info@editkaro.in</p>
+
+                <p>Phone: +91 87670 84269 </p>
+
+                <p>123 Creative Hub,Mumbai, India</p>
+
+            </div>
+            <div class="footer-social">
+
+                <h3>Follow Us</h3>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/vaultofcodes.store/" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="https://www.youtube.com/@vaultofcodes/featured" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/company/vaultofcodes/" target="_blank" rel="noopener noreferrer" >
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 EditKaro. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+    <button id="backToTop" aria-label="Back To Top">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+</button>
+    <div id="toast"></div>
+    <script src="script.js"></script>
+</body>
+
+
+</html>
